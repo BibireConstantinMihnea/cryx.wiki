@@ -11,10 +11,10 @@ The following resources are delivered in accordance with the project assignment:
 | Requirement Category | Description & Status | Location / Link |
 | :--- | :--- | :--- |
 | **1. Application Source** | Fully implemented solution (Backend + Frontend). <br> *Note: Instructions for local deployment/cloud setup included below.* | [📂 Source Code](../) |
-| **2. Design Docs** | **C4 Model** (Context & Container Diagrams) and **SOA** Architecture. <br> Describes main modules, data flows, and input/output formats. | [📄 Architecture Diagrams](./docs) |
+| **2. Design Docs** | **C4 Model** (Context & Container Diagrams) and **SOA** Architecture. <br> Describes main modules, data flows, and input/output formats. | [📄 Architecture Diagrams](../blob/main/docs) |
 | **3. API Specification** | **OpenAPI 3.0** specification for the REST API. <br> Includes usage examples for `/crypto` and `/ingest` endpoints. | [📄 openapi.yaml](../blob/main/docs/openapi.yaml) |
-| **4. Technical Report** | **Scholarly HTML** (min. 10 pages) covering: <br> • Internal data structures & models <br> • API implementation details (REST) <br> • RDF Knowledge Model & Ontology usage <br> • Integration with external sources (CoinMarketCap) & SPARQL Queries <br> • Conformance to **Linked Data principles** | [📄 View Technical Report](./docs/ScholarlyDoc.html) |
-| **5. User Guide** | **Scholarly HTML** guide including: <br> • Step-by-step usage manual <br> • Screen-captures <br> • **3 Pragmatic Case Studies** | [📄 View User Guide](./docs/ScholarlyDoc.html) |
+| **4. Technical Report** | **Scholarly HTML** (min. 10 pages) covering: <br> • Internal data structures & models <br> • API implementation details (REST) <br> • RDF Knowledge Model & Ontology usage <br> • Integration with external sources (CoinMarketCap) & SPARQL Queries <br> • Conformance to **Linked Data principles** | [📄 View Technical Report](../blob/main/docs/ScholarlyDoc.html) |
+| **5. User Guide** | **Scholarly HTML** guide including: <br> • Step-by-step usage manual <br> • Screen-captures <br> • **3 Pragmatic Case Studies** | [📄 View User Guide](../blob/main/docs/ScholarlyDoc.html) |
 | **6. Video Demo** | (U)HD-quality video demonstration (Duration: 5 minutes). | [🎥 Watch Demo (YouTube/Drive Link)](https://www.youtube.com/watch?v=Jl9hi_hJXNM) |
 
 ## 🏗 Architecture & Design
